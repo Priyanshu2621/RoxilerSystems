@@ -1,0 +1,119 @@
+/* Ensure body takes full screen and centers content */
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc); /* Optional gradient */
+}
+
+/* Full center container */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+}
+
+/* Login form styling */
+.login-form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 325px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Decorative circle */
+.login-form::before {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: rgba(78, 84, 200, 0.1);
+  border-radius: 50%;
+  top: -30px;
+  left: -30px;
+  z-index: -1;
+}
+
+/* Title */
+.login-form h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #333;
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+/* Inputs */
+.login-form input {
+  width: 95%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.login-form input:focus {
+  border-color: #4e54c8;
+  box-shadow: 0 0 8px rgba(78, 84, 200, 0.4);
+  outline: none;
+}
+
+/* Button */
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #4e54c8, #8f94fb);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.4s ease-in-out;
+}
+
+.login-form button:hover {
+  background: linear-gradient(90deg, #4348b4, #7f85f5);
+  transform: scale(1.02);
+}
+
+/* Footer link */
+.login-form p {
+  text-align: center;
+  margin-top: 15px;
+  color: #555;
+}
+
+.login-form p span {
+  color: #4e54c8;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.login-form p span:hover {
+  color: #2d3195;
+}
+
+/* Smooth fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

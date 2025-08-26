@@ -1,0 +1,314 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.admin-dashboard {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.admin-dashboard.dark-mode {
+  background-color: #1a1a2e;
+  color: #f0f2f5;
+}
+
+/* Header */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #ddd;
+  flex-wrap: wrap; /* Added for responsiveness */
+}
+
+.admin-dashboard.dark-mode .main-header {
+  border-bottom-color: #444;
+}
+
+.main-header h1 {
+  font-size: 2.5rem;
+  margin: 0;
+  color: #43cea2;
+}
+
+.main-header button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #43cea2;
+  color: white;
+  transition: background-color 0.3s ease;
+  margin-left: 10px; /* Added spacing between buttons */
+}
+
+.main-header button:hover {
+  background-color: #3aa686;
+}
+
+/* Summary Cards */
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.admin-dashboard.dark-mode .card {
+  background-color: #2e2e4e;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #43cea2;
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.card p {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Add Sections & Filters */
+.add-section,
+.filters,
+.list-section,
+.charts {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2rem;
+}
+
+.admin-dashboard.dark-mode .add-section,
+.admin-dashboard.dark-mode .filters,
+.admin-dashboard.dark-mode .list-section,
+.admin-dashboard.dark-mode .charts {
+  background-color: #2e2e4e;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.add-section h3,
+.list-section h3,
+.charts h3 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  color: #43cea2;
+}
+
+.add-section input,
+.add-section select,
+.filters input,
+.filters select {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.admin-dashboard.dark-mode .add-section input,
+.admin-dashboard.dark-mode .add-section select,
+.admin-dashboard.dark-mode .filters input,
+.admin-dashboard.dark-mode .filters select {
+  background-color: #3e3e5e;
+  color: #f0f2f5;
+  border-color: #555;
+}
+
+.add-section button {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #43cea2;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-section button:hover {
+  background-color: #3aa686;
+}
+
+.filters {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap; /* Added for responsiveness */
+}
+
+.filters input,
+.filters select {
+  margin-bottom: 0;
+  flex-grow: 1; /* Added to distribute space evenly */
+}
+
+/* Tables */
+.table-container { /* New wrapper for tables to handle overflow */
+  overflow-x: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  background-color: #ffffff; /* Same background as list-section */
+}
+
+.admin-dashboard.dark-mode .table-container {
+  background-color: #2e2e4e;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: #f5f5f5;
+}
+
+.admin-dashboard.dark-mode thead {
+  background-color: #3e3e5e;
+}
+
+th,
+td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  white-space: nowrap; /* Prevents text from wrapping in cells */
+}
+
+.admin-dashboard.dark-mode th,
+.admin-dashboard.dark-mode td {
+  border-bottom-color: #444;
+}
+
+tr:hover {
+  background-color: #f9f9f9;
+}
+
+.admin-dashboard.dark-mode tr:hover {
+  background-color: #333355;
+}
+
+td input,
+td select {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.admin-dashboard.dark-mode td input,
+.admin-dashboard.dark-mode td select {
+  background-color: #3e3e5e;
+  color: #f0f2f5;
+  border-color: #555;
+}
+
+td button {
+  padding: 0.5rem 0.75rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem; /* Added for better spacing on mobile */
+}
+
+td button:nth-child(1) {
+  background-color: #36a2eb;
+  color: white;
+}
+
+td button:nth-child(1):hover {
+  background-color: #2980b9;
+}
+
+td button:nth-child(2) {
+  background-color: #ff6384;
+  color: white;
+}
+
+td button:nth-child(2):hover {
+  background-color: #c0392b;
+}
+
+/* Charts Section */
+.charts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .charts {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.chart-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.admin-dashboard.dark-mode .chart-card {
+  background-color: #2e2e4e;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.chart-card canvas {
+  max-width: 100%;
+  height: auto !important;
+}
+
+/* PDF Button */
+.pdf-btn {
+  display: block;
+  width: 250px;
+  margin: 2rem auto 0;
+  padding: 1rem;
+  background-color: #43cea2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.pdf-btn:hover {
+  background-color: #3aa686;
+}
